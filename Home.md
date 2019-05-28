@@ -3,7 +3,7 @@
 * [https://developers.google.com/web/tools/lighthouse/?hl=ko](https://developers.google.com/web/tools/lighthouse/?hl=ko)
 
 ## 품질 측정 영역
-* Performance
+* [Performance](https://github.com/youme0123/lighthouse/wiki/Performance)
 * Progressive Web App
 * Best Practices
 * Accessibility
