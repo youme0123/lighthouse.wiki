@@ -5,6 +5,6 @@
 ## 품질 측정 영역
 * [Performance](https://github.com/youme0123/lighthouse/wiki/Performance)
 * Progressive Web App
-* Best Practices
+* [https://github.com/youme0123/lighthouse/wiki/Best-Practices](Best Practices)
 * Accessibility
 * SEO
