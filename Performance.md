@@ -1,5 +1,6 @@
 # Performance
 
+## Metrics
 ### First Contentful Paint
 ### Speed Index
 ### Time to Interactive
@@ -7,7 +8,7 @@
 ### First CPU Idle
 ### Estimated Input Latency
 
-# Opportunities
+## Opportunities
 ### Eliminate render-blocking resources
 ### Defer offscreen images
 ### Serve images in next-gen formats
