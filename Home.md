@@ -5,7 +5,11 @@
 # Install
 1. Chrome의 확장 프로그램으로 추가
 2. Chrome 개발자 도구의 Audit 메뉴
-3. CLI
+3. CLI  
+```
+$ npm install -g lighthouse     
+$ lighthouse https://devlopers.google.com/  
+```
 
 ## 품질 측정 영역
 * [Performance](https://github.com/youme0123/lighthouse/wiki/Performance)
